@@ -1,0 +1,376 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff1f2;
+    font-family: Georgia, serif;
+    color: #754b55;
+}
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.small-heading {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #bd8292;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 65px;
+    color: #a75d73;
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 450px;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.enter-button {
+    background-color: #c47b91;
+    color: white;
+    text-decoration: none;
+    padding: 16px 35px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.enter-button:hover {
+    background-color: #a75d73;
+    transform: scale(1.05);
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background-color: #fffafa;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #a75d73;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+section {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+section h2 {
+    color: #a75d73;
+    font-size: 32px;
+}
+.photo-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.photo-card {
+    width: 250px;
+    text-align: center;
+}
+
+.photo-card img {
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 130px 130px 20px 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.photo-card p {
+    margin-top: 15px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #a75d73;
+    font-style: italic;
+}
+.reasons-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.reason-card {
+    background-color: #fffafa;
+    width: 250px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.reason-card:hover {
+    transform: translateY(-8px);
+}
+
+.reason-card h3 {
+    color: #a75d73;
+    margin-bottom: 15px;
+}
+.dreams-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.dream-card {
+    background-color: #fffafa;
+    width: 250px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.dream-card:hover {
+    transform: translateY(-8px);
+}
+
+.dream-card span {
+    font-size: 35px;
+}
+
+.dream-card h3 {
+    color: #a75d73;
+    margin: 15px 0;
+}
+.envelope-button {
+    background-color: #c47b91;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+.envelope-button:hover {
+    background-color: #a75d73;
+}
+
+.letter-box {
+    display: none;
+    background-color: #fffafa;
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 40px;
+    border-radius: 15px;
+    line-height: 2;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.letter-box h3 {
+    color: #a75d73;
+    margin-bottom: 20px;
+}
+#story p {
+    font-size: 22px;
+    line-height: 2;
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .photo-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .photo-card {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .photo-card img {
+        width: 100%;
+    }
+
+    .reasons-container,
+    .dreams-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* Photo animation */
+.photo-card img {
+    transition: transform 0.4s ease;
+}
+
+.photo-card img:hover {
+    transform: scale(1.05);
+}
+
+/* Card animation */
+.reason-card,
+.dream-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.reason-card:hover,
+.dream-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(167, 93, 115, 0.2);
+}
+.floating-hearts {
+    position: fixed;
+    bottom: -50px;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.floating-hearts span {
+    position: absolute;
+    color: #d98ba3;
+    font-size: 25px;
+    opacity: 0;
+    animation: floatUp 8s linear infinite;
+}
+
+.floating-hearts span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-hearts span:nth-child(2) {
+    left: 25%;
+    animation-delay: 2s;
+}
+
+.floating-hearts span:nth-child(3) {
+    left: 40%;
+    animation-delay: 4s;
+}
+
+.floating-hearts span:nth-child(4) {
+    left: 55%;
+    animation-delay: 1s;
+}
+
+.floating-hearts span:nth-child(5) {
+    left: 70%;
+    animation-delay: 3s;
+}
+
+.floating-hearts span:nth-child(6) {
+    left: 85%;
+    animation-delay: 5s;
+}
+
+.floating-hearts span:nth-child(7) {
+    left: 95%;
+    animation-delay: 6s;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+.music-player {
+    text-align: center;
+    padding: 15px;
+    background-color: #ecd1e2;
+    margin: 30px auto;
+    max-width: 300px;
+    border-radius: 50px;
+}
+
+.music-player p {
+    color: #a75d73;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.music-player audio {
+    width: 100%;
+}
+#countdown {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fffafa;
+}
+
+#countdown h2 {
+    color: #a75d73;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#loveCounter {
+    color: #a75d73;
+    font-size: 22px;
+    margin-top: 25px;
+}
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #fffafa;
+    color: #a75d73;
+    line-height: 2;
+    font-style: italic;
+}
