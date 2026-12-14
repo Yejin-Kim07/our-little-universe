@@ -536,3 +536,7 @@ footer {
     background: #a75d73;
     transform: scale(1.06);
 }
+body.present-page {
+    background: #fff1f2 !important;
+    background-image: none !important;
+}
