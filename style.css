@@ -540,3 +540,22 @@ body.present-page {
     background: #fff1f2 !important;
     background-image: none !important;
 }
+/* GLOBAL WEBSITE COLOUR THEME */
+
+body {
+    background-color: #fff1f2 !important;
+    background-image: linear-gradient(
+        135deg,
+        #fff1f2,
+        #f9dce5,
+        #fffafa
+    ) !important;
+    color: #754b55;
+}
+
+/* Keep all three pages consistent */
+
+body.present-page,
+body {
+    background-color: #fff1f2 !important;
+}
