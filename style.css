@@ -559,3 +559,19 @@ body.present-page,
 body {
     background-color: #fff1f2 !important;
 }
+/* ONE CONSISTENT BACKGROUND FOR ALL THREE PAGES */
+
+body {
+    background: linear-gradient(
+        135deg,
+        #fff1f2 0%,
+        #f9dce5 50%,
+        #fffafa 100%
+    ) !important;
+
+    color: #754b55;
+}
+
+body.present-page {
+    min-height: 100vh;
+}
