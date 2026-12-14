@@ -386,7 +386,7 @@ footer {
 
 .present-page {
     min-height: 100vh;
-    background: linear-gradient(135deg, #fff1f2, #f9dce5, #fffafa);
+   background: linear-gradient(135deg, #fff1f2 0%, #f9dce5 50%, #fffafa 100%) !important;
     display: flex;
     justify-content: center;
     align-items: center;
