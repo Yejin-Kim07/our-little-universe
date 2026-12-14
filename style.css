@@ -575,3 +575,99 @@ body {
 body.present-page {
     min-height: 100vh;
 }
+/* ===== FINAL WEBSITE MAKEOVER ===== */
+
+/* Main background */
+body {
+    background: #fff1f3 !important;
+    color: #704653 !important;
+}
+
+/* Navigation */
+.navbar {
+    background: #fffafa !important;
+}
+
+/* All main sections */
+section {
+    background: #fff1f3 !important;
+    color: #704653 !important;
+}
+
+/* Relationship counter */
+#countdown {
+    background: #f8e3e8 !important;
+}
+
+/* Alternate section backgrounds */
+#memories,
+#dreams,
+#letter {
+    background: #fcebef !important;
+}
+
+/* All paragraph text */
+section p,
+.photo-card p,
+.reason-card p,
+.dream-card p,
+.gift-reveal p {
+    color: #704653 !important;
+    opacity: 1 !important;
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+    color: #a65370 !important;
+}
+
+/* Cards */
+.photo-card,
+.reason-card,
+.dream-card,
+.letter-box,
+.gift-reveal {
+    background-color: #fffafa !important;
+}
+
+/* Music player */
+.music-player {
+    background-color: #f8e3e8 !important;
+}
+
+/* Footer */
+footer {
+    background: #f8e3e8 !important;
+    color: #704653 !important;
+}
+/* IMPROVED TEXT READABILITY */
+
+section p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #704653 !important;
+    font-weight: 400;
+}
+
+.reason-card p,
+.dream-card p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.photo-card p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+#loveCounter {
+    color: #704653 !important;
+    font-weight: 500;
+}
+
+section h2 {
+    margin-bottom: 22px;
+    letter-spacing: 0.5px;
+}
