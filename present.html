@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Gift For Nonu 🎁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="present-page">
+
+    <div class="present-container">
+
+        <p class="present-small-heading">MADE WITH LOTS OF LOVE</p>
+
+        <h1>One More Little Surprise, Nonu! ❤️</h1>
+
+        <p class="present-description">
+            Because birthdays deserve a little extra magic.
+        </p>
+<div class="gift-box" onclick="openGift()">
+    <div class="gift-lid"></div>
+    <div class="gift-ribbon"></div>
+    <div class="gift-body">🎁</div>
+</div>
+
+<p class="gift-instruction">Click the little gift, Nonu! ♡</p>
+<div id="giftReveal" class="gift-reveal">
+    <h2>HAPPY BIRTHDAY, MY NONU! ❤️</h2>
+
+    <div class="mini-cars">🏎️ 🚗 🏎️</div>
+
+    <h3>A little something for your little collection!</h3>
+
+    <p>
+        Because I know how much you love these little beauties.
+        I hope this makes you smile! ❤️
+    </p>
+</div>
+
+    </div>
+<script>
+    function openGift() {
+        document.getElementById("giftReveal").style.display = "block";
+        document.querySelector(".gift-box").style.display = "none";
+        document.querySelector(".gift-instruction").style.display = "none";
+    }
+</script>
+
+</body>
+</html>

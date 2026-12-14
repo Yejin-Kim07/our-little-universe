@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -59,6 +60,7 @@ h1 {
     align-items: center;
     padding: 25px 50px;
     background-color: #fffafa;
+    position: relative;
 }
 
 .nav-links a {
@@ -191,11 +193,16 @@ section h2 {
     border-radius: 15px;
     line-height: 2;
     box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    font-family: 'Dancing Script', cursive;
+font-size: 25px;
+line-height: 1.8;
 }
 
 .letter-box h3 {
     color: #a75d73;
     margin-bottom: 20px;
+    font-family: 'Dancing Script', cursive;
+font-size: 36px;
 }
 #story p {
     font-size: 22px;
@@ -373,4 +380,159 @@ footer {
     color: #a75d73;
     line-height: 2;
     font-style: italic;
+}
+
+/* PRESENT PAGE */
+
+.present-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff1f2, #f9dce5, #fffafa);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.present-container {
+    max-width: 700px;
+    padding: 50px 25px;
+}
+
+.present-small-heading {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #bd8292;
+    margin-bottom: 30px;
+}
+
+.present-container h1 {
+    font-size: 48px;
+    color: #a75d73;
+    margin-bottom: 25px;
+}
+
+.present-description {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #754b55;
+}
+
+/* GIFT BOX */
+
+.gift-box {
+    position: relative;
+    width: 150px;
+    height: 140px;
+    margin: 70px auto 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.gift-box:hover {
+    transform: scale(1.1);
+}
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    width: 150px;
+    height: 100px;
+    background: #c47b91;
+    border-radius: 8px;
+    font-size: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 25px;
+    left: -10px;
+    width: 170px;
+    height: 30px;
+    background: #a75d73;
+    border-radius: 8px;
+    z-index: 2;
+}
+
+.gift-ribbon {
+    position: absolute;
+    top: 25px;
+    left: 65px;
+    width: 20px;
+    height: 115px;
+    background: #ffe3a8;
+    z-index: 3;
+}
+
+.gift-instruction {
+    color: #a75d73;
+    font-size: 17px;
+    font-style: italic;
+    margin-top: 25px;
+}
+/* GIFT REVEAL */
+
+.gift-reveal {
+    display: none;
+    background: #fffafa;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(167, 93, 115, 0.15);
+    animation: revealGift 1s ease;
+}
+
+.gift-reveal h2 {
+    color: #a75d73;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.mini-cars {
+    font-size: 55px;
+    margin: 25px 0;
+}
+
+.gift-reveal h3 {
+    color: #a75d73;
+    margin-bottom: 15px;
+}
+
+.gift-reveal p {
+    color: #754b55;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+@keyframes revealGift {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* OPEN PRESENT BUTTON */
+
+.present-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 16px 35px;
+    background: #c47b91;
+    color: white;
+    text-decoration: none;
+    border-radius: 40px;
+    font-size: 17px;
+    transition: 0.3s ease;
+}
+
+.present-button:hover {
+    background: #a75d73;
+    transform: scale(1.06);
 }
