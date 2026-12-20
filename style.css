@@ -671,3 +671,208 @@ section h2 {
     margin-bottom: 22px;
     letter-spacing: 0.5px;
 }
+/* PHOTOS BESIDE THE BIRTHDAY LETTER */
+
+.letter-layout {
+    display: none;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.letter-layout .letter-box {
+    display: block;
+    flex: 1;
+    max-width: 650px;
+    margin: 0;
+}
+
+.letter-photos {
+    width: 380px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.letter-photos img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    padding: 9px 9px 20px;
+    background: #fffafa;
+    box-shadow: 0 5px 15px rgba(80, 40, 50, 0.15);
+    border-radius: 3px;
+    transform: rotate(-3deg);
+    transition: transform 0.3s ease;
+}
+
+.letter-photos img:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.letter-photos img:hover {
+    transform: rotate(0deg) scale(1.04);
+}
+
+@media (max-width: 800px) {
+    .letter-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .letter-photos {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .letter-layout .letter-box {
+        width: 100%;
+    }
+}
+/* =========================
+   NONU'S SPECIAL QUIZ
+========================= */
+
+.quiz-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.quiz-container {
+    width: 100%;
+    max-width: 750px;
+    padding: 55px 35px;
+    text-align: center;
+    background: #fffafa;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(80, 40, 50, 0.12);
+}
+
+.quiz-small-heading {
+    color: #a65370;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.quiz-container h1 {
+    color: #a65370;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.quiz-description {
+    color: #704653;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+#questionNumber {
+    color: #a65370;
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+#questionText {
+    color: #704653;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+#optionsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin: auto;
+}
+
+#optionsContainer button,
+#successBox button {
+    padding: 16px 20px;
+    border: 2px solid #e7b9c8;
+    border-radius: 30px;
+    background: #fff1f3;
+    color: #704653;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#optionsContainer button:hover,
+#successBox button:hover {
+    background: #d99aaa;
+    color: white;
+    transform: translateY(-3px);
+}
+
+#feedback {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #a65370;
+    font-weight: bold;
+}
+
+#successBox h2 {
+    color: #a65370;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#successBox p {
+    color: #704653;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#successBox button {
+    background: #d99aaa;
+    color: white;
+    padding: 17px 30px;
+}
+
+@media (max-width: 600px) {
+    .quiz-container {
+        padding: 40px 20px;
+    }
+
+    .quiz-container h1 {
+        font-size: 28px;
+    }
+
+    #questionText {
+        font-size: 21px;
+    }
+}
+/* FLOATING HEART CELEBRATION */
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    pointer-events: none;
+    z-index: 9999;
+    animation: heartFloat 2s ease-out forwards;
+}
+
+@keyframes heartFloat {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}

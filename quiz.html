@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Quiz For Nonu ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="quiz-page">
+
+    <div class="quiz-container">
+
+        <p class="quiz-small-heading">JUST ONE LITTLE TEST ❤️</p>
+
+        <h1>How Well Do You Know Me, Nonu?</h1>
+
+        <p class="quiz-description">
+            Five little questions about your favourite girl.
+            Let's see how well you know me! 🤭
+        </p>
+
+        <div id="quizBox">
+
+            <p id="questionNumber">Question 1 of 5</p>
+
+            <h2 id="questionText"></h2>
+
+            <div id="optionsContainer"></div>
+
+            <p id="feedback"></p>
+
+        </div>
+
+        <div id="successBox" style="display:none;">
+
+            <h2>YOU DID IT, NONU!! ❤️</h2>
+
+            <p>You got all five questions right!</p>
+
+            <button onclick="unlockPresent()">
+                Unlock Your Present 🎁
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        const questions = [
+
+            {
+                question: "What's my favourite colour?",
+                options: ["Black 🖤", "Pink 🩷"],
+                answer: 0
+            },
+
+            {
+                question: "What can instantly make me happy?",
+                options: ["Kinder Joy 🍫", "A maths assignment 📚"],
+                answer: 0
+            },
+
+            {
+                question: "What's my favourite food?",
+                options: ["Pizza 🍕", "Biryani 🍗"],
+                answer: 1
+            },
+
+            {
+                question: "When did we first meet?",
+                options: ["2 October 2022 ❤️", "14 February 2023 💕"],
+                answer: 0
+            },
+
+            {
+                question: "What's my nickname for you?",
+                options: ["Babu 🧸", "Nonu ❤️"],
+                answer: 1
+            }
+
+        ];
+
+        let currentQuestion = 0;
+
+        function showQuestion() {
+
+            document.getElementById("questionNumber").innerText =
+                "Question " + (currentQuestion + 1) + " of 5";
+
+            document.getElementById("questionText").innerText =
+                questions[currentQuestion].question;
+
+            document.getElementById("feedback").innerText = "";
+
+            const optionsContainer =
+                document.getElementById("optionsContainer");
+
+            optionsContainer.innerHTML = "";
+
+            questions[currentQuestion].options.forEach((option, index) => {
+
+                const button = document.createElement("button");
+
+                button.innerText = option;
+
+                button.onclick = function() {
+                    checkAnswer(index);
+                };
+
+                optionsContainer.appendChild(button);
+
+            });
+
+        }
+
+        function checkAnswer(selected) {
+
+            const feedback = document.getElementById("feedback");
+
+            if (selected === questions[currentQuestion].answer) {
+
+             feedback.innerText = "THAT'S MY BOY!! ❤️🥹";
+		createHearts();
+
+                currentQuestion++;
+
+                setTimeout(function() {
+
+                    if (currentQuestion < questions.length) {
+                        showQuestion();
+                    } else {
+                        document.getElementById("quizBox").style.display = "none";
+                        document.getElementById("successBox").style.display = "block";
+                    }
+
+                }, 1000);
+
+            } else {
+
+                feedback.innerText = "Oops! Try again, baby! 🤭";
+
+            }
+
+        }
+
+        function unlockPresent() {
+
+            localStorage.setItem("quizCompleted", "yes");
+
+            window.location.href = "present.html";
+
+        }
+
+        showQuestion();
+function createHearts() {
+
+    for (let i = 0; i < 12; i++) {
+
+        const heart = document.createElement("span");
+
+        heart.innerHTML = "❤️";
+
+        heart.className = "floating-heart";
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.animationDelay = Math.random() * 0.5 + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 2000);
+
+    }
+
+}
+
+    </script>
+
+</body>
+</html>
