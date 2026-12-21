@@ -876,3 +876,11 @@ section h2 {
     }
 
 }
+.mini-cars img {
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    object-fit: contain;
+}

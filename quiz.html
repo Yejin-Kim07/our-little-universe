@@ -36,7 +36,7 @@
 
             <h2>YOU DID IT, NONU!! ❤️</h2>
 
-            <p>You got all five questions right!</p>
+            <p>You got all six questions right!</p>
 
             <button onclick="unlockPresent()">
                 Unlock Your Present 🎁
@@ -76,9 +76,14 @@
 
             {
                 question: "What's my nickname for you?",
-                options: ["Babu 🧸", "Nonu ❤️"],
+                options: ["Riju 🧸", "Nonu ❤️"],
                 answer: 1
-            }
+            },
+		{
+  		  question: "What was the colour of my dress when we first met?",
+  		  options: ["Red ❤️", "Blue 💙"],
+ 		  answer: 0
+	  }
 
         ];
 
@@ -87,7 +92,7 @@
         function showQuestion() {
 
             document.getElementById("questionNumber").innerText =
-                "Question " + (currentQuestion + 1) + " of 5";
+                "Question " + (currentQuestion + 1) + " of 6";
 
             document.getElementById("questionText").innerText =
                 questions[currentQuestion].question;
